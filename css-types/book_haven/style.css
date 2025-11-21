@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #D0B29C;
+    color: black;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.menu a {
+    color: black;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+.welcome {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.welcome h1 {
+    font-size: 28px;
+    color: #2d2d2d;
+}
+
+.welcome p {
+    margin: 10px 0;
+    font-size: 16px;
+    color: #555;
+}
+
+.welcome button {
+    background-color: #C1731A;
+    color: white;
+    border: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 25px;
+    padding-right: 25px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.collection {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.collection h2 {
+    font-size: 22px;
+    margin-bottom: 30px;
+    color: #7D4016;
+}
+
+.frames {
+    display: flex;
+    justify-content: center;
+    padding-top: 0;
+    padding-right: 20px;
+    padding-bottom: 0;
+    padding-left: 20px;
+}
+
+.frame {
+    text-align: center;
+    width: 150px;
+    margin-top: 0;
+    margin-right: 20px;
+    margin-bottom: 30px;
+    margin-left: 20px;
+}
+
+.frame img {
+    width: 150px;
+    height: 100px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    background-color: #f1f1f1;
+}
+
+.frame p {
+    font-size: 16px;
+    color: #333;
+}
+
+.about {
+    text-align: center;
+    margin-top: 50px;
+    margin-right: auto;
+    margin-left: auto;
+    margin-bottom: 50px;
+    width: 80%;
+}
+
+.about h2 {
+    color: #7D4016;
+    margin-bottom: 15px;
+}
+
+.about p {
+    line-height: 1.6;
+    color: #333;
+    font-size: 15px;
+}
+
+footer {
+    background-color: #B8916E;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 0;
+    padding-right: 0;
+    margin-top: 40px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 8px;
+    margin-right:8px;
+    font-size: 14px;
+}

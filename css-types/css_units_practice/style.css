@@ -1,0 +1,27 @@
+.container{
+    width: 50%;
+    min-height: 400px;
+    background-color:#bc5ec2 ;
+    border: 2px solid red;
+}
+
+.vp-box{
+    height: 100px;
+    width: 50vw;
+    background-color: #f762a7;
+    border: 1px solid yellow;
+}
+
+.px-box{
+    height: 100px;
+    width: 400px;
+    background-color: #ff7a87;
+    border: 1px solid green;
+}
+
+.pc-box{
+    height: 100px;
+    width: 50%;
+    background-color: #ffa26b;
+    border: 1px solid violet;
+}

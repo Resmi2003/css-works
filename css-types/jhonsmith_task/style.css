@@ -1,0 +1,41 @@
+body {
+    height: 100vh;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    min-height: 250px;
+    width: 500px;
+    background-color: rgb(209, 117, 132);
+    position: relative;
+}
+
+.card img {
+    height: 150px;
+    width: 150px;
+    position: absolute;
+    top: 55%;
+    bottom: 1%;
+    transform: translate(-50%, -50%);
+}
+
+.card h1 {
+    text-align: right;
+    padding-right: 45px;
+    padding-top: 20px;
+    font-size: 55px;
+    font-weight: 500;
+    line-height: 30px;
+}
+
+.card h2 {
+    text-align: right;
+    padding-right: 105px;
+    font-size: 35px;
+    font-weight: 548;
+    line-height: 8px;
+}

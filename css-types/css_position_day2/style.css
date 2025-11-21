@@ -1,0 +1,22 @@
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.parent{
+    width: 50%;
+    height: 350px;
+    background-color: aquamarine;
+    position: relative;
+}
+
+.child-box{
+    width: 200px;
+    height: 200px;
+    background-color: yellowgreen;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+}
